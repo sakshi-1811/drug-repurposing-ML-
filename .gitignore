@@ -1,0 +1,19 @@
+# Environments & dependencies
+.venv/
+venv/
+node_modules/
+
+# Build outputs
+dist/
+build/
+*.pyc
+__pycache__/
+
+# OS & IDE files
+.DS_Store
+.vscode/
+.idea/
+.env
+
+# Generated vector stores
+backend/app/data/vector_store/faiss_index

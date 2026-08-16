@@ -1,0 +1,15 @@
+fastapi>=0.111
+uvicorn[standard]>=0.30
+python-multipart>=0.0.9
+pandas>=2.0
+numpy>=1.26
+scikit-learn>=1.4
+
+# --- RAG pipeline (Doctor Chat) ---
+langchain>=0.3
+langchain-community>=0.3
+langchain-text-splitters>=0.3
+langchain-google-genai>=2.0
+langchain-huggingface>=0.1
+sentence-transformers>=3.0
+faiss-cpu>=1.8
